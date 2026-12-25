@@ -1,0 +1,15 @@
+category,name,field,value
+Bank,ICICI,Account Holder,Sai
+Bank,ICICI,Bank Name,ICICI Bank
+Bank,ICICI,Account Number,136554656
+Bank,ICICI,IFSC Code,51656565
+Bank,DCB,Account Holder,Sai
+Bank,DCB,Bank Name,DCB Bank
+Bank,DCB,Account Number,465165266
+Bank,DCB,IFSC Code,5665656
+Website,Codegnan,Website Link,mani@gmail.com
+Website,Codegnan,Email,manikanta@gmail.com
+Website,Codegnan,Password,Mani@5432@
+Website,ChatGPT,Website Link,chatgpt.com
+Website,ChatGPT,Email,mani@gmail.com
+Website,ChatGPT,Password,Mani@5432@
